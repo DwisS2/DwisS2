@@ -1,20 +1,27 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ilham-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ilham-light.svg">
-    <img src="./assets/ilham-light.svg" width="100%" alt="Ilham Fikri — Software Engineer and Founder of Bikinpage">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="./assets/selat-dark-small.avif">
+    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="./assets/selat-dark-small.jpg">
+    <source media="(max-width: 1011px) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="./assets/selat-light-small.avif">
+    <source media="(max-width: 1011px)" srcset="./assets/selat-light-small.jpg">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="./assets/selat-dark.avif">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/selat-dark.jpg">
+    <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="./assets/selat-light.avif">
+    <img src="./assets/selat-light.jpg" width="100%" alt="Ilham Fikri — Software Engineer and Founder of Bikinpage">
   </picture>
 </p>
 
-I’m a full-stack software engineer in Indonesia. Since 2022, I’ve worked on software for higher education, from **Laravel** APIs and **PostgreSQL** data models to **React** interfaces in **TypeScript**.
+I’ve worked as a software engineer since 2022, building digital products, business software, and systems for higher education.
 
 ### Selected work
 
 <p>
-  <a href="https://bikinpage.com/"><img src="./assets/bikinpage.jpg" width="49%" alt="Bikinpage studio with a three-dimensional particle landscape"></a>
-  <a href="https://tryvia-beta.vercel.app/"><img src="./assets/tryvia.jpg" width="49%" alt="Tryvia exam preparation preview with a floating island and a sample question link"></a>
+  <a href="https://bikinpage.com/"><img src="./assets/bikinpage.jpg" width="49%" alt="Visit Bikinpage, a studio website with an interactive 3D landscape"></a>
+  <a href="https://tryvia-beta.vercel.app/"><img src="./assets/tryvia.jpg" width="49%" alt="Explore Tryvia and try a sample exam question"></a>
 </p>
 
-**[Bikinpage](https://bikinpage.com/)** · I founded the studio to build websites and business software. For our portfolio, I paired an interactive **Three.js** scene with a [text edition](https://bikinpage.com/read/index.html) for visitors who want to go straight to the work.
+**[Bikinpage](https://bikinpage.com/)** · I founded the studio to build websites and custom software for businesses. Visitors can explore a 3D scene or go straight to the work. [How I built the portfolio](https://github.com/DwisS2/bikinpage-showcase)
 
-**[Tryvia](https://tryvia-beta.vercel.app/)** · I’m building an exam prep product for Indonesian learners. The pre-launch site uses JavaScript and CSS to bring four exam tracks to life. You can try a question before signing up.
+**[Tryvia](https://tryvia-beta.vercel.app/)** · I’m building an exam prep product for learners in Indonesia. The pre-launch site lets you try a question before you sign up. [What happens if signup times out?](https://github.com/DwisS2/tryvia-showcase)
+
+[Discuss a project with me](https://bikinpage.com/?lang=en#/contact)
